@@ -235,8 +235,9 @@ function newGame() {
 
   if (!dictionaryReady) return;
 
-  answer = commonAnswers[
-    Math.floor(Math.random() * commonAnswers.length)
+  // Choose from ALL downloaded five-letter words
+  answer = answerWords[
+    Math.floor(Math.random() * answerWords.length)
   ];
 
   guesses = [];
